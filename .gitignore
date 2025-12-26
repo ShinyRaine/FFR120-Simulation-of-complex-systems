@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__
+results
+*.pdf
+*.png
+*.tex
+*.log
+*.bib
+/data
+*.tex
